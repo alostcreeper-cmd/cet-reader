@@ -1,0 +1,233 @@
+{
+  "article_count": 24,
+  "total_body_words": 17917,
+  "body_word_count_range": [
+    700,
+    929
+  ],
+  "expected_source_headwords": 1028,
+  "assigned_headwords": 1028,
+  "unique_assigned_headwords": 1028,
+  "covered_source_headwords": 1028,
+  "missing_assigned_headwords": [],
+  "evidence_scope": "Article bodies only; titles and target lists excluded.",
+  "methodology": "Exact tokens plus bounded inflection candidates; derivative substitutions do not satisfy coverage. Numeric checks do not themselves certify literary quality.",
+  "articles": [
+    {
+      "id": "01",
+      "title": "When Studying Becomes a Performance",
+      "word_count": 929,
+      "paragraph_count": 10,
+      "assigned": 44,
+      "matched_assigned": 44,
+      "missing": []
+    },
+    {
+      "id": "02",
+      "title": "What Should an Exam Measure?",
+      "word_count": 724,
+      "paragraph_count": 8,
+      "assigned": 44,
+      "matched_assigned": 44,
+      "missing": []
+    },
+    {
+      "id": "03",
+      "title": "What a Museum Can Teach a Classroom",
+      "word_count": 716,
+      "paragraph_count": 8,
+      "assigned": 44,
+      "matched_assigned": 44,
+      "missing": []
+    },
+    {
+      "id": "04",
+      "title": "Choosing a Job Beyond the Salary",
+      "word_count": 710,
+      "paragraph_count": 8,
+      "assigned": 44,
+      "matched_assigned": 44,
+      "missing": []
+    },
+    {
+      "id": "05",
+      "title": "The Work Behind a Working Team",
+      "word_count": 700,
+      "paragraph_count": 8,
+      "assigned": 43,
+      "matched_assigned": 43,
+      "missing": []
+    },
+    {
+      "id": "06",
+      "title": "When Flexibility Becomes Pressure",
+      "word_count": 725,
+      "paragraph_count": 8,
+      "assigned": 42,
+      "matched_assigned": 42,
+      "missing": []
+    },
+    {
+      "id": "07",
+      "title": "Keeping Judgment in the Loop",
+      "word_count": 713,
+      "paragraph_count": 8,
+      "assigned": 44,
+      "matched_assigned": 44,
+      "missing": []
+    },
+    {
+      "id": "08",
+      "title": "The Permission Hidden Inside Convenience",
+      "word_count": 715,
+      "paragraph_count": 8,
+      "assigned": 41,
+      "matched_assigned": 41,
+      "missing": []
+    },
+    {
+      "id": "09",
+      "title": "Before You Share That Story",
+      "word_count": 736,
+      "paragraph_count": 8,
+      "assigned": 44,
+      "matched_assigned": 44,
+      "missing": []
+    },
+    {
+      "id": "10",
+      "title": "Clean Energy and Difficult Choices",
+      "word_count": 709,
+      "paragraph_count": 8,
+      "assigned": 43,
+      "matched_assigned": 43,
+      "missing": []
+    },
+    {
+      "id": "11",
+      "title": "The City Between Destinations",
+      "word_count": 703,
+      "paragraph_count": 8,
+      "assigned": 42,
+      "matched_assigned": 42,
+      "missing": []
+    },
+    {
+      "id": "12",
+      "title": "The Hidden Life of a Broken Appliance",
+      "word_count": 720,
+      "paragraph_count": 8,
+      "assigned": 42,
+      "matched_assigned": 42,
+      "missing": []
+    },
+    {
+      "id": "13",
+      "title": "The Purchase Before the Reason",
+      "word_count": 754,
+      "paragraph_count": 9,
+      "assigned": 43,
+      "matched_assigned": 43,
+      "missing": []
+    },
+    {
+      "id": "14",
+      "title": "A Small Business Cannot Forecast Everything",
+      "word_count": 706,
+      "paragraph_count": 8,
+      "assigned": 43,
+      "matched_assigned": 43,
+      "missing": []
+    },
+    {
+      "id": "15",
+      "title": "Why the Same Price Rise Feels Different",
+      "word_count": 812,
+      "paragraph_count": 9,
+      "assigned": 43,
+      "matched_assigned": 43,
+      "missing": []
+    },
+    {
+      "id": "16",
+      "title": "Rest Is Not a Reward for Finishing Everything",
+      "word_count": 753,
+      "paragraph_count": 9,
+      "assigned": 41,
+      "matched_assigned": 41,
+      "missing": []
+    },
+    {
+      "id": "17",
+      "title": "The Problem with a Perfect Routine",
+      "word_count": 783,
+      "paragraph_count": 9,
+      "assigned": 41,
+      "matched_assigned": 41,
+      "missing": []
+    },
+    {
+      "id": "18",
+      "title": "After the Plan Falls Apart",
+      "word_count": 795,
+      "paragraph_count": 9,
+      "assigned": 44,
+      "matched_assigned": 44,
+      "missing": []
+    },
+    {
+      "id": "19",
+      "title": "The Distance Before the Starting Line",
+      "word_count": 762,
+      "paragraph_count": 9,
+      "assigned": 43,
+      "matched_assigned": 43,
+      "missing": []
+    },
+    {
+      "id": "20",
+      "title": "Who Gets to Decide What a Public Space Is For?",
+      "word_count": 766,
+      "paragraph_count": 9,
+      "assigned": 43,
+      "matched_assigned": 43,
+      "missing": []
+    },
+    {
+      "id": "21",
+      "title": "Care as Part of Ordinary Life",
+      "word_count": 730,
+      "paragraph_count": 9,
+      "assigned": 42,
+      "matched_assigned": 42,
+      "missing": []
+    },
+    {
+      "id": "22",
+      "title": "A Tradition That Is Allowed to Change",
+      "word_count": 749,
+      "paragraph_count": 9,
+      "assigned": 41,
+      "matched_assigned": 41,
+      "missing": []
+    },
+    {
+      "id": "23",
+      "title": "Disagreement Without an Enemy",
+      "word_count": 740,
+      "paragraph_count": 9,
+      "assigned": 43,
+      "matched_assigned": 43,
+      "missing": []
+    },
+    {
+      "id": "24",
+      "title": "Choosing Before Certainty Arrives",
+      "word_count": 767,
+      "paragraph_count": 9,
+      "assigned": 44,
+      "matched_assigned": 44,
+      "missing": []
+    }
+  ]
+}

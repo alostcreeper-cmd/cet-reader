@@ -1,0 +1,36 @@
+name: Build Windows reader
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: reader
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: reader/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npx playwright install chromium
+      - run: npm run test:ui
+      - run: npm run test:desktop
+      - run: npm run pack:win
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+      - name: Checksums
+        shell: pwsh
+        run: Get-FileHash release/*.exe -Algorithm SHA256 | Format-List | Out-File release/SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CET-Reader-Windows-x64
+          path: |
+            reader/release/*.exe
+            reader/release/SHA256SUMS.txt
+          if-no-files-found: error

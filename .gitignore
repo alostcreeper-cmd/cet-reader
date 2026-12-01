@@ -1,0 +1,11 @@
+node_modules/
+reader/dist/
+reader/release/
+reader/test-results/
+reader/playwright-report/
+.DS_Store
+._*
+.env
+.env.*
+!.env.example
+*.log
